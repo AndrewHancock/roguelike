@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling>=1.0.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "Roguelike"
+version = "0.0.1"
+description = "The most primite proof-of-concept for a python based rogue like. "
+
+# Author details
+authors = [
+    { name = "Andrew Hancock", email = "AndrewNeilHancock@gmail.com" },
+]
+
+
+license = { text = "Apache" }
+
+requires-python = ">=3.12"
+
+readme = "README.md"
+
+dependencies = [
+    "tcod"
+]
+
+# Classification metadata for PyPI
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+# Optional links to display on the project's PyPI page
+[project.urls]
+#Homepage = "https://placeholder.com"
+#Documentation = "https://placeholder.com/docs"
+#Source = "https://github.com/user/repo"
+#Issues = "https://github.com/user/repo/issues"
+
+# Optional sections can be added below for tools like black, ruff, pytest, etc.
+
+# [tool.black]
+# line-length = 88
+# target-version = ['py310']
